@@ -1,0 +1,21 @@
+[package]
+name = "fs-format-tuf"
+description = "FreeSynergy: the files of a TUF repository (root, timestamp, snapshot, targets) gathered from the proofs of a delivery and answered to tough from one owned map; the format half of the TUF trust"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+keywords = ["tuf", "update", "security", "tough"]
+categories = ["cryptography"]
+
+[dependencies]
+# The contract: `Proofs`, `FileName`, `ProofFault`, `TrustRefusal`. The RELEASED crate from the registry, no path.
+fs-kernel-catalogs = { version = "0.8.6", registry = "freesynergy" }
+# Foreign code, used only through this adapter (no fork, no patch).
+tough = { version = "0.24", default-features = false }
+serde_json = "1"
+url = "2"
+futures = { version = "0.3", default-features = false }
