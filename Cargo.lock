@@ -308,7 +308,7 @@ dependencies = [
 
 [[package]]
 name = "fs-format-tuf"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "fs-kernel-catalogs",
  "futures",
