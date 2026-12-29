@@ -7,9 +7,11 @@
 //! every file.
 #![deny(missing_docs)]
 
+mod claim;
 mod gather;
 pub mod limits;
 mod transport;
 
+pub use claim::{TufClaim, TufRecord};
 pub use gather::gather;
 pub use transport::{Files, MapTransport};
