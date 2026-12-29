@@ -2,7 +2,7 @@
 # (actions/semver-baseline): baseline = ALWAYS the newest version of the package in the registry `freesynergy`
 # (unpacked .crate), never a git tag. `version` is the NEW version (this head). No version of the package in the
 # registry yet = green, the log says "no baseline: first registry version" (that is the case for fs-format-tuf:
-# the first entry is 0.1.0). Runs on every tag, on every unreviewed/* push and by hand.
+# the first entry is 0.1.1; 0.1.0 was tagged but its release run failed, nothing was published). Runs on every tag, on every unreviewed/* push and by hand.
 name: semver
 on:
   push:
@@ -27,4 +27,4 @@ jobs:
         uses: FreeSynergy-Net/fs-tool-release/actions/semver-baseline@d31aa75d8cef5cf8a90b232835ea85e70825ac09
         with:
           package: fs-format-tuf
-          version: "0.1.0"
+          version: "0.1.1"
